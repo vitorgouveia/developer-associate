@@ -1,0 +1,37 @@
+---
+layout: default
+---
+
+<link href="{{ site.baseurl }}/assets/css/exam.css" rel="stylesheet" />
+<link href="{{ site.baseurl }}/assets/css/custom.css" rel="stylesheet" />
+
+<p>
+  Select the correct answers for each question, including multiple-choice
+  options when applicable, and click <b>Submit</b> to view your results. The
+  quiz calculates your score and percentage, highlighting any incorrect
+  questions to help you identify areas for improvement.
+</p>
+
+<p>
+  Click on the <b>Answer</b> button for the correct answer and its explanation.
+</p>
+
+<p>
+  If this practice exam has been helpful to you please share it with others and
+  react to this below.
+</p>
+
+<hr />
+
+{{content}}
+
+<button type="button" onclick="submitQuiz()">Submit</button>
+
+<div id="result" style="display: none">
+  <h2>Your Score: <span id="score"></span></h2>
+  <p class="percentage">Percentage: <span id="percentage"></span>%</p>
+</div>
+
+<hr />
+
+<script src="{{ site.baseurl }}/assets/js/exam.js"></script>
