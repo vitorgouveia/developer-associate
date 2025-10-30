@@ -1,3 +1,11 @@
+.page-header {
+  background: linear-gradient(120deg, #1e40af, #3b82f6) !important;
+}
+
+.main-content h1 {
+  color: #1e40af !important;
+}
+
 .img {
   height: 2rem;
   width: 2rem;
@@ -51,7 +59,7 @@
 }
 details summary {
   cursor: pointer;
-  background: #159957b5 !important;
+  background: #1e40af !important;
   color: white;
   border-radius: 1rem;
   padding-left: 1rem;
